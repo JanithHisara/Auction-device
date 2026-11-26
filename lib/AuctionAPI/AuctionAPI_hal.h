@@ -1,0 +1,20 @@
+#ifndef AUCTION_API_HAL_H
+#define AUCTION_API_HAL_H
+
+// Backend API Server Configuration
+#define AUCTION_SERVER_HOST "16.4.84.189"
+#define AUCTION_SERVER_PORT 4000
+#define AUCTION_BASE_URL "http://16.4.84.189:4000"
+#define AUCTION_WS_URL "ws://16.4.84.189:4000/api/ws"
+
+#define AUCTION_PROTOCOL_VERSION 1
+#define AUCTION_REQUEST_TIMEOUT_MS 12000
+#define AUCTION_WS_CONNECT_TIMEOUT_MS 20000
+#define AUCTION_WS_RECONNECT_MAX_MS 30000
+#define AUCTION_WS_HEARTBEAT_SECONDS 20
+#define AUCTION_WS_MAX_MESSAGE 8192
+// Socket chunks are assembled separately into the full message buffer.
+#define AUCTION_WS_IO_BUFFER 1024
+#define AUCTION_WS_JSON_CAPACITY 12288
+
+#endif // AUCTION_API_HAL_H
